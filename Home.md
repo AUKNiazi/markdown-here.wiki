@@ -1,4 +1,4 @@
-Adam Pritchard edited this page on Mar 21, 2015 · 21 revisions, Foked from github/adam-p
+Adam Pritchard edited this page on Mar 21, 2015 · 21 revisions, Forked from github/adam-p
 
 Welcome to the *Markdown Here* wiki!
 
